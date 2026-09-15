@@ -1,0 +1,12 @@
+# Laravel 11 — bootstrap/app.php میں شامل کریں:
+
+->withMiddleware(function (Middleware $middleware) {
+    $middleware->alias([
+        'admin' => \App\Http\Middleware\AdminMiddleware::class,
+        'not.blocked' => \App\Http\Middleware\EnsureNotBlocked::class,
+    ]);
+})
+
+# Laravel 10 — app/Http/Kernel.php میں:
+# 'admin' => \App\Http\Middleware\AdminMiddleware::class,
+# 'not.blocked' => \App\Http\Middleware\EnsureNotBlocked::class,

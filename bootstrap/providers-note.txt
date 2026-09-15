@@ -1,0 +1,4 @@
+Laravel 11 — bootstrap/providers.php میں شامل کریں:
+  App\Providers\SiteServiceProvider::class,
+
+یا config/app.php providers array میں۔
